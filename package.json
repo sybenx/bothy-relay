@@ -1,6 +1,6 @@
 {
   "name": "bothy",
-  "version": "0.35.2",
+  "version": "0.35.3",
   "private": true,
   "type": "module",
   "description": "A single-user nostr relay that runs on the Cloudflare free tier and deploys in one click.",
@@ -19,14 +19,14 @@
     "@noble/hashes": "2.4.0"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "1.11.1",
+    "@cloudflare/vitest-plugin": "1.11.3",
     "typescript": "7.0.2",
     "vitest": "4.1.12",
-    "wrangler": "4.172.1"
+    "wrangler": "4.173.1"
   },
   "allowScripts": {
     "fsevents@2.3.3": true,
     "esbuild@0.28.2": true,
-    "workerd@1.20261207.1": true
+    "workerd@1.20261208.1": true
   }
 }
